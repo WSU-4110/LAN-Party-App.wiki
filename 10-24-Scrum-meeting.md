@@ -60,4 +60,5 @@ Prepping for Sunday work.
 Other free time has been limited.
 
 **What to do next?**
+
 Work on functions 10/25.
