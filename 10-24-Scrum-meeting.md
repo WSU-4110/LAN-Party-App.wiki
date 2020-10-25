@@ -7,7 +7,7 @@ Made new repo, learned how to merge repositories and remade project boards. We h
 
 None.
 
-***What are you doing next?**
+**What are you doing next?**
 
 Finish image upload and change email/password.
 
