@@ -1,0 +1,27 @@
+Scrum meeting - 7:52-8:01 pm <hr><br>
+* We talked about new expectations for scrum meeting setup and adapted to them.
+* Meeting ran 9 minutes
+
+**FR20 Set (and change) User Avatar - Thadd**
+
+Challenges: Setting up S3 bucket. Front end UI is "kind of ugly", but bucket has been set up and works. Working on patch function for front end.
+
+
+**FR1 Find Parties - James**
+
+Challenges: Done in terms of passing data, but need to narrow down search variables (location, name, etc).
+
+
+**FR5 Register for Parties - Jarred**
+
+Challenges: Issues with update function.
+
+
+**FR 21/22 Update Account Endpoints (change username/pass/etc) & Update Avatar - Logan**
+
+Challenges: Keeping private stuff private.
+
+
+**FR 9/11 Age Gate and Set Hardware Requirements - Randall**
+
+Challenges: Almost there.
