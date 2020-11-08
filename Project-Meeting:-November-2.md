@@ -1,6 +1,6 @@
-Scrum meeting - 8:58 pm <hr><br>
+Project meeting - 8:58 pm <hr><br>
 * We talked about what we've gotten done over the weekend and what we need to do by Thursday's presentation.
-* Meeting ran 19 minutes
+* Meeting ran 60 minutes
 
 **FR22 Change email and password - Thadd**
 
