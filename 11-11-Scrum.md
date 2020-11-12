@@ -1,4 +1,4 @@
-Scrum meeting - 8:42 pm -  <hr><br>
+Scrum meeting - 8:42 pm - 8:54  <hr><br>
 * We talked about what we've done in Sprint 3 so far and discussed Assignment 5.
 * Meeting ran 12 minutes.
 
