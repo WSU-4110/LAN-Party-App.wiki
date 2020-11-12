@@ -1,5 +1,5 @@
 ## **Summary**
-* Meting began at 8:30 pm
+* Meeting began at 8:30 pm
 * Talked about expectations for Sprint 3 and beyond, then assigned functional requirement division.
 * Meeting ran 69 minutes
 
