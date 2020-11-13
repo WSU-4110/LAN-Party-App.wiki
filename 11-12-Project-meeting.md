@@ -13,8 +13,8 @@
 * Host should not be able to leave party
 * Edit avatar needs a "cancel" option
 * Change email/password needs feedback
-* Remove ranking system
+* Remove ranking system from user page
 
 ## Possible new FR
-* Show active parties
+* Show active parties on user page
 * Party history on user page
