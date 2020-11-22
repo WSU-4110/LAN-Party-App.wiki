@@ -1,64 +1,32 @@
-# Thadd 
-**What has member been working on?**
+Scrum meeting - 8:30 pm - 9:35 
+* Meeting ran 65 minutes.<hr>
 
-Made new repo, learned how to merge repositories and remade project boards. We had two repos for eight weeks, one for front and one for back.
+**Thadd - Made new repo, learned how to merge repositories and remade project boards. We had two repos for eight weeks, one for front and one for back.**
 
-**What issues have arisen?**
+Challenges: None.
 
-None.
+Next up: Finish image upload and change email/password.
 
-**What are you doing next?**
+**James - Made new page for party info, then moved that info to homepage in accordion format.**
 
-Finish image upload and change email/password.
+Challenges: To get accordion to function properly, had to create function to parse through parties.
 
-# James
-**What has member been working on?**
+Next up: Find and register for parties. Maybe view party info.
 
-Made new page for party info, then moved that info to homepage in accordion format.
+**Logan - Added a way to generate unique username and changing password.**
 
-**What issues have arisen?**
+Challenges: Not much. Figuring out how to get username tables.
 
-To get accordion to function properly, had to create function to parse through parties.
+Next up: Split issues up and deploy to local machine. Start working on adding friends.
 
-**What to do next?**
+**Jarred - Gotten get/update parties up and running.**
 
-Find and register for parties. Maybe view party info.
+Challenges: When passing values from party js to party api, values would be undefined. Not understanding update expression.
 
-# Logan
-**What has member been working on?**
+Next up: Party update function.
 
-Added a way to generate unique username and changing password.
+**Randall - Prepping for Sunday work.**
 
-**What issues have arisen?**
+Challenges: Other free time has been limited.
 
-Not much. Figuring out how to get username tables.
-
-**What to do next?**
-
-Split issues up and deploy to local machine. Start working on adding friends.
-
-# Jarred
-**What has member been working on?**
-
-Gotten get/update parties up and running.
-
-**What issues have arisen?**
-
-When passing values from party js to party api, values would be undefined. Not understanding update expression.
-
-**What to do next?**
-
-Party update function.
-
-# Randall
-**What has member been working on?**
-
-Prepping for Sunday work.
-
-**What issues have arisen?**
-
-Other free time has been limited.
-
-**What to do next?**
-
-Work on functions 10/25.
+Next up: Work on functions 10/25.
