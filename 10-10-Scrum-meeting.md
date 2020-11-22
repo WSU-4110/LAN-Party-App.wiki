@@ -1,3 +1,6 @@
+Scrum meeting - 8:30 pm - 9:15  <hr><br>
+* Meeting ran 45 minutes.
+
 **Thadd - Created and styled signup, the login functionality and got both functional.**
 
 Challenges: Working with backend team to set endpoints and organize.
