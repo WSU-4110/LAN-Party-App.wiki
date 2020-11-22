@@ -1,13 +1,8 @@
-# **Weekly Meeting (rescheduled from Monday)**
+Scrum meeting - 8:30 pm - 8:42
+* Meeting ran 12 minutes. Just a quick one during midterms week (rescheduled from Monday).<hr><br>
 
-## Backend
+**Thadd - Added "Edit Avatar" button.**
 
-Jarred: Worked on updating party name
+**Jarred - Worked on updating party name.**
 
-Rest of team: Nothing new to report. Midterms.
-
-## Frontend
-
-Thadd: Added "Edit Avatar" button.
-
-Rest of team: Nothing new to report. Midterms.
+**Rest of team: Nothing new to report. Midterms.**
