@@ -1,6 +1,6 @@
-Scrum meeting - 8:33 pm - 8:56  <hr><br>
+Scrum meeting - 8:33 pm - 8:56 
 * We talked about what we've done since Saturday.
-* Meeting ran 23 minutes.
+* Meeting ran 23 minutes. <hr>
 
 **Thadd - Updated the party location input to search for real addresses and got invite friend working. Also made QoL changes: Avatar button up top when logged in, incorrect password message, logging out sends you to login page, etc.**
 
