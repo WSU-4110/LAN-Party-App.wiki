@@ -1,5 +1,5 @@
-Scrum meeting - 8:40 pm - 9:00  <hr><br>
-* Meeting ran 20 minutes.
+Scrum meeting - 8:40 pm - 9:00
+* Meeting ran 20 minutes.<hr>
 
 **Thadd - QoL fixes, began working on FR 15 and fixed bug 77**
 
