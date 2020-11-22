@@ -1,6 +1,6 @@
 # **Divying up Sprint 2 Work**
-Scrum meeting - 8:30 pm - 9:44  <hr><br>
-* Meeting ran 74 minutes.
+Scrum meeting - 8:30 pm - 9:44 
+* Meeting ran 74 minutes.<hr>
 
 **Logan - FR2: Add Friend, FR 19: View Friends List, FR20: Set User Avatar, FR21: Change User Avatar, Fr22: Change Email and Password, FR23: View Party Info**
 
