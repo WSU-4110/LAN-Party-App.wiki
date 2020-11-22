@@ -1,63 +1,36 @@
-# Thadd 
-**What has member been working on?**
+Scrum meeting - 8:30 pm - 9:10  <hr><br>
+* Meeting ran 40 minutes.
 
-React frontend basics.
+**Thadd - React frontend basics.**
 
-**What issues have arisen?**
+Challenges:  Deciding on UI framework.
 
-Deciding on a framework for UI.
+Next up: Continuing to work on frontend.
 
-****What are you doing next?**
 
-Continuing to work on frontend.
+**James - UMLs and activity diagrams.**
 
-# James
-**What has member been working on?**
+Challenges: Deciding on UI framework.
 
-UMLs and activity diagrams.
+Next up: Learning more about JS.
 
-**What issues have arisen?**
 
-Deciding on UI framework.
+**Jarred - Got salt and hash done.**
 
-**What to do next?**
+Challenges: None.
 
-Learning more about JS.
+Next up: User creation.
 
-# Logan
-**What has member been working on?**
 
-Working on setting up MongoDB on Heroku and connecting it.
+**Logan - Working on setting up MongoDB on Heroku and connecting it.**
 
-**What issues have arisen?**
+Challenges: Paywall for Object Rocket.
 
-Pay wall for Object Rocket.
+Next up: Functions for Sprint 1.
 
-**What to do next?**
 
-Functions for Sprint 1.
+**Randall - JS tutorials**
 
-# Jarred
-**What has member been working on?**
+Challenges: A lot to learn.
 
-Got salt and hash done.
-
-**What issues have arisen?**
-
-None. Pro level.
-
-**What to do next?**
-
-User creation.
-
-# Randall
-**What has member been working on?**
-
-JS tutorials.
-
-**What issues have arisen?**
-
-A lot to learn.
-
-**What to do next?**
-Help with backend.
+Next up: Help where I can.
