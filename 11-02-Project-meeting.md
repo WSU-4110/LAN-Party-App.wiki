@@ -29,4 +29,5 @@ Challenges: Environmental variable work.
 Challenges: Had issues connecting to database to see changes in app while coding. Thadd corrected it for me today.
 
 
-## ChangesFR25 moved to Sprint 2
+## Changes
+FR25 moved to Sprint 2
