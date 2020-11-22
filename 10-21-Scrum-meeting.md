@@ -1,5 +1,5 @@
 Scrum meeting - 8:30 pm - 8:42
-* Meeting ran 12 minutes. Just a quick one during midterms week (rescheduled from Monday).<hr><br>
+* Meeting ran 12 minutes. Just a quick one during midterms week (rescheduled from Monday).<hr>
 
 **Thadd - Added "Edit Avatar" button.**
 
