@@ -1,64 +1,29 @@
-# Thadd 
-**What has member been working on?**
+**Thadd - Created and styled signup, the login functionality and got both functional.**
 
-Created and styled signup, the login functionality and got both functional.
+Challenges: Working with backend team to set endpoints and organize.
 
-**What issues have arisen?**
+Next up: Working on Create Party functionality (a frontend feature).
 
-Working with backend team to set endpoints and organize.
+**James - Made user page and UMLs**
 
-****What are you doing next?**
+Challenges: Fixing the backend, since working mostly on frontend.
 
-Working on Create Party functionality (a frontend feature).
+Next up: Expanding user page. Going to learn more about JS.
 
-# James
-**What has member been working on?**
+**Logan - Login and create account**
 
-Made user page and UMLs
+Challenges: Setting up serverless. Also, figuring out how to configure DynamoDB.
 
-**What issues have arisen?**
+Next up: In progress functions for Sprint 1.
 
-Fixing the backend, since working mostly on frontend.
+**Jarred - Made basic functionality for accounts (creating logging in and passwords)**
 
-**What to do next?**
+Challenges: Serverless issues. Data to be ported over.
 
-Expanding user page. Going to learn more about JS.
+Next up: Working on backend user creation and sign-in.
 
-# Logan
-**What has member been working on?**
+**Randall - Learning Node and getting familiar with software**
 
-Login and create account.
+Challenges: Software issues.
 
-**What issues have arisen?**
-
-Setting up serverless. Also, figuring out how to configure DynamoDB.
-
-**What to do next?**
-
-In progress functions for Sprint 1.
-
-# Jarred
-**What has member been working on?**
-
-Made basic functionality for accounts (creating, logging in, passwords).
-
-**What issues have arisen?**
-
-Serverless issues. Data to be ported over.
-
-**What to do next?**
-
-Working on backend user creation and sign-in.
-
-# Randall
-**What has member been working on?**
-
-Learning Node and getting familiar with software.
-
-**What issues have arisen?**
-
-Software issues.
-
-**What to do next?**
-
-Continuing to learn Node and help more with backend.
+Next up: Continuing to learn Node and help more with backend.
