@@ -1,5 +1,5 @@
-Scrum meeting - 8:30 pm - 9:10  <hr><br>
-* Meeting ran 40 minutes.
+Scrum meeting - 8:30 pm - 9:10 
+* Meeting ran 40 minutes. <hr>
 
 **Thadd - React frontend basics.**
 
