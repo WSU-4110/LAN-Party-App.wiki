@@ -1,6 +1,6 @@
-Scrum meeting - 8:30 pm - 9:03  <hr><br>
+Scrum meeting - 8:30 pm - 9:03
 * We talked about what we've done since Thursday.
-* Meeting ran 33 minutes.
+* Meeting ran 33 minutes.<hr>
 
 **Thadd - Added button to invite friend. Disabled hosts ability to leave a party.**
 
