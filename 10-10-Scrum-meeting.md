@@ -1,5 +1,5 @@
-Scrum meeting - 8:30 pm - 9:15  <hr><br>
-* Meeting ran 45 minutes.
+Scrum meeting - 8:30 pm - 9:15 
+* Meeting ran 45 minutes.<hr>
 
 **Thadd - Created and styled signup, the login functionality and got both functional.**
 
