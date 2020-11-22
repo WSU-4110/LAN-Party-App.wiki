@@ -1,3 +1,6 @@
+ Sprint meeting - 8:30-9:20
+* Meeting ran 50 minutes.<hr>
+
 Changes made to sprints:
 
 — ADD    Setup Database Tables to    Moved to sprint 1
