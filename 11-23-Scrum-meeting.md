@@ -32,3 +32,5 @@ Next up: Going to test and merge branch with jarred and add/remove favorite game
 **Randall - Remove party member**
 
 Challenges: Having trouble testing.
+
+Next up: Formatting.
