@@ -1,11 +1,11 @@
 Scrum meeting - 8:34-9:00
 * Meeting ran 26 minutes. <hr>
 
-**Thadd - Fixed bugs and finished FRs. QoL fix: Added accept and deny request buttons on user page.**
+**Thadd - Fixed bugs and finished FRs.**
 
 Challenges: Fixing duplicate username and incorrect party info. Forgot to use keys in the correct spot.
 
-Next up: Help Jarred with CSS.
+Next up: Help Jarred with CSS and QoL fix: Added accept and deny request buttons on user page.
 
 
 **James - Finished FRs.**
