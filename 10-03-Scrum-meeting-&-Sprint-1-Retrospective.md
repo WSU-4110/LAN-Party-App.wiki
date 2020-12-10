@@ -1,5 +1,6 @@
 Scrum meeting - 8:30 pm - 9:10 
 * Meeting ran 40 minutes. <hr>
+* Began by reviewing what was done in Sprint 1 and what needs to be done in Sprint 2
 
 **Thadd - React frontend basics.**
 
